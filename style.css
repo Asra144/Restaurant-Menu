@@ -1,0 +1,499 @@
+/* General Styling */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f7f8fc; /* Light background */
+  color: #333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+/* Set a background image for the entire page */
+body {
+  background-image: url(images/background.webp);
+  background-size: cover;  /* Makes sure the image covers the whole screen */
+  background-position: center;  /* Centers the image */
+  background-attachment: fixed; /* Keeps the background fixed while scrolling */
+  color: #fff;  /* Ensures text is readable over the background */
+}
+
+/* Optional: Add some padding to avoid content touching edges */
+.container {
+  padding-top: 80px;  /* Gives space for the header */
+}
+  .add-to-cart-btn {
+      background-color: #ffcc00;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 1.5rem;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .add-to-cart-btn:hover {
+      background-color: #ff9900;
+    }
+
+    /* Cart container styles */
+    #cart-container {
+      position: fixed;
+      top: 10%;
+      right: 10px;
+      width: 300px;
+      background: #fff;
+      border: 1px solid #ccc;
+      padding: 15px;
+      box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+      display: none; /* Initially hidden */
+      z-index: 1000;
+    }
+
+    #cart-container h4 {
+      text-align: center;
+    }
+
+    .cart-item {
+      margin-bottom: 10px;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 10px;
+    }
+
+    #cart-total {
+      font-weight: bold;
+      margin-top: 10px;
+      text-align: center;
+    }
+
+    #cart-button {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background-color: #ffcc00;
+      color: white;
+      padding: 15px;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+
+    #cart-button:hover {
+      background-color: #ff9900;
+    }#cart-btn {
+  position: relative;
+}
+
+#cart-badge {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background-color: red;
+  color: white;
+  padding: 5px;
+  border-radius: 50%;
+}
+/* Cart Button */
+#cart-btn {
+  position: relative;
+  background-color: #6e4e3b; /* Brown color */
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+/* Cart Badge */
+#cart-badge {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background-color: red;
+  color: white;
+  padding: 5px;
+  border-radius: 50%;
+  font-size: 12px;
+}
+
+/* Cart Container */
+#cart-container {
+  display: none;
+  background-color: #5c4033; /* Darker brown background */
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  position: absolute;
+  top: 50px;
+  right: 10px;
+  width: 300px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Checkout Button */
+#checkout-btn {
+  background-color: #6e4e3b; /* Darker brown color */
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+#checkout-btn:hover {
+  background-color: #5c4033; /* Lighter brown on hover */
+}
+/* Style the search input and button */
+.input-group {
+  max-width: 150px; /* Shorten the width of the search bar */
+  margin-right: 20px; /* Add some space between the search bar and other elements */
+}
+
+/* Brown color with slight transparency for input field */
+.input-group input {
+  background-color: rgba(139, 69, 19, 0.8); /* Brown color with opacity */
+  color: white; /* Text color */
+  border: 1px solid rgba(139, 69, 19, 0.8); /* Border matches input background */
+  border-radius: 5px 0 0 5px; /* Rounded left corners */
+}
+
+/* Brown color with slight transparency for button */
+.input-group button {
+  background-color: rgba(139, 69, 19, 0.8); /* Brown color with opacity */
+  color: white; /* Icon color */
+  border-radius: 0 5px 5px 0; /* Rounded right corners */
+}
+
+/* Hover effect for the button */
+.input-group button:hover {
+  background-color: rgba(139, 69, 19, 1); /* Darken brown when hovered */
+}
+
+/* General Header Styling */
+.menu-themed-header {
+  background: linear-gradient(135deg, #5d4037, #795548); /* Warm browns */
+  color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+  width: 90%;
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* Rotating Glow Effect */
+.menu-themed-header::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255, 204, 128, 0.3), transparent 70%);
+  z-index: 0;
+  animation: rotateGlow 8s linear infinite; /* Smooth animation */
+}
+
+@keyframes rotateGlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Title Styling */
+.branch-title {
+  font-family: "Roboto Slab", serif;
+  font-size: 2.5rem;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+  color: #ffd54f; /* Bright golden yellow */
+  text-shadow: 0 4px 10px rgba(255, 213, 79, 0.8);
+  position: relative;
+  z-index: 1;
+}
+
+/* Info Text Styling */
+.info {
+  font-family: "Roboto", sans-serif;
+  font-size: 1.1rem;
+  margin: 5px 0;
+  position: relative;
+  z-index: 1;
+  color: #ffcc80; /* Soft orange */
+}
+
+/* Highlight Colors */
+.status {
+  color: #f44336; /* Warm red */
+  font-weight: bold;
+}
+
+.phone-number {
+  color: #ffca28; /* Vibrant yellow */
+  font-weight: bold;
+}
+
+.order-type {
+  color: #ffee58; /* Bright golden yellow */
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* Responsive Styling */
+@media (max-width: 768px) {
+  .branch-title {
+    font-size: 2rem;
+  }
+  .info {
+    font-size: 0.95rem;
+  }
+}
+/* Logo Container */
+.logo-container {
+  position: absolute; /* Position it relative to the header */
+  top: 10px;
+  left: 15px;
+  z-index: 10; /* Ensure it stays above the glow */
+}
+
+.logo {
+  width: 60px; /* Adjust size as needed */
+  height: auto;
+  border-radius: 8px; /* Rounded corners for a modern look */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* Subtle shadow */
+  transition: transform 0.3s ease; /* Animation for hover effect */
+}
+
+.logo:hover {
+  transform: scale(1.1); /* Slight zoom on hover */
+}
+/* Header Actions (Search & Cart Buttons) */
+.header-actions {
+  position: absolute;
+  top: 20px;
+  right: 20px; /* Position the buttons to the top right */
+  z-index: 1000;
+}
+
+.header-actions .btn {
+  font-size: 1rem; /* Increase font size for better readability */
+  padding: 12px 15px;
+  border-radius: 30px;
+  background-color: rgba(255, 255, 255, 0.2); /* Slight background to make text visible */
+  color: rgb(85, 33, 9); /* Ensure icon and text are white */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.3); /* Light border for definition */
+  display: flex;
+  align-items: center;
+}
+
+.header-actions .btn i {
+  margin-right: 8px; /* Space between icon and text */
+}
+
+.header-actions .btn-text {
+  display: inline-block;
+}
+
+/* Hover Effect */
+.header-actions .btn:hover {
+  background-color: #ffcc80; /* Light yellow on hover */
+  color: #fff;
+  transform: scale(1.05); /* Slight zoom effect */
+}
+
+/* Active Button Effect */
+.header-actions .btn:active {
+  background-color: #ff9900; /* Slightly darker yellow when clicked */
+}
+
+/* Icon Adjustment for better visibility */
+.header-actions .btn i {
+  font-size: 1.3rem; /* Increase icon size */
+}
+
+.header-actions .btn-text {
+  font-size: 1rem; /* Ensure text size is consistent */
+}
+
+/* Adjust layout for smaller screens */
+@media (max-width: 768px) {
+  .website-logo-container {
+    top: 10px;
+    left: 10px;
+  }
+
+  .header-actions {
+    top: 10px;
+    right: 10px;
+  }
+
+  .branch-title {
+    font-size: 2rem;
+  }
+}
+
+
+p {
+  margin: 0 0 10px;
+  color: #555;
+}
+/* Navigation Tabs */
+.nav-tabs .nav-link {
+  font-weight: bold;
+  color: #fff; /* White text for the tab links */
+  background-color: rgba(139, 69, 19, 0.8); /* Brown background with slight transparency */
+  border: 1px solid transparent;
+  border-radius: 5px;
+  margin-right: 5px;
+  padding: 10px 15px;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Hover effect */
+.nav-tabs .nav-link:hover {
+  background-color: rgba(139, 69, 19, 1); /* Darker brown on hover */
+  color: #fff; /* Keep text white on hover */
+}
+
+/* Active tab */
+.nav-tabs .nav-link.active {
+  background-color: rgba(139, 69, 19, 1); /* Darker brown for active tab */
+  color: #fff !important; /* Ensure text stays white */
+  border-color: #794408; /* Lighter brown border */
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+
+/* Tab Content */
+.tab-content {
+  background-color: #794215;
+  padding: 20px;
+  border: 1px solid #dee2e6;
+  border-radius: 5px;
+  margin-top: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Item Cards Styling */
+.row .col-md-3 {
+  background-color: #d3af80;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin: 15px 0;
+  text-align: center;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.row .col-md-3:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Item Images */
+.row .col-md-3 img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* Item Details */
+.row .col-md-3 p {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.row .col-md-3 span {
+  font-size: 14px;
+  color: #777;
+}
+
+/* Add-to-Cart Button */
+.row .col-md-3 button {
+  background-color: #52270b;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.row .col-md-3 button:hover {
+  background-color: #5c3a08;
+}
+
+/* Order Details Section */
+.order-details {
+  background-color: #ffffff;
+  padding: 20px;
+  border: 1px solid #dee2e6;
+  border-radius: 5px;
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.order-details h4 {
+  font-size: 18px;
+  color: #7a3e06;
+  font-weight: bold;
+}
+
+.order-details p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Checkout Button */
+.order-details button {
+  background-color: #d36e0f;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.order-details button:hover {
+  background-color: #218838;
+}
+
+/* Footer Styling */
+footer {
+  text-align: center;
+  padding: 20px 0;
+  background-color: #f8f9fa;
+  color: #777;
+  font-size: 14px;
+}
+
+/* Responsive Styling */
+@media (max-width: 768px) {
+  .nav-tabs .nav-link {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+
+  .row .col-md-3 {
+    margin: 10px 0;
+    padding: 10px;
+  }
+
+  .order-details {
+    margin-top: 20px;
+  }
+}
+
+  

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Menu</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+  <style>
+    .order-details {
+      border: 1px solid #ddd;
+      padding: 15px;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="logo-container">
+    <img src="images/DALL·E 2024-11-27 02.41.53 - A professional and clean logo featuring a fork and knife crossing in an elegant style, resembling a restaurant menu logo. The color scheme is based on.webp" alt="Restaurant Logo" class="logo">
+  </div>
+     <!-- Search and Cart buttons -->
+     <div class="header-actions d-flex">
+      <!-- Search Button -->
+      <button class="btn btn-outline-light me-3" type="button" id="search-btn">
+        <i class="fas fa-search"></i> Search
+      </button>
+
+      <!-- Cart Button -->
+      <button class="btn btn-outline-light" type="button" id="cart-btn">
+        <i class="fas fa-shopping-cart"></i> Cart
+      </button>
+        <!-- Cart badge showing number of items -->
+  <span id="cart-badge" class="badge badge-danger position-absolute" style="top: -10px; right: -10px; display: none;"></span>
+</button>
+
+
+    </div>
+  </div>
+  <header class="menu-themed-header text-center py-4">
+    
+    <h1 class="branch-title">Aun Abbas Branch</h1>
+    <p class="info">
+      Open Hours: <span class="status">Closed</span>
+    </p>
+    <p class="info">
+      Phone Number: <span class="phone-number">01234567892</span>
+    </p>
+    <p class="info">
+      Order Type: <span class="order-type">Schedule for Later</span>
+    </p>
+  </header>
+  
+
+    <!-- Tabs for Sections -->
+    <ul class="nav nav-tabs" id="menuTabs" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" id="tax-testing-tab" data-bs-toggle="tab" data-bs-target="#tax-testing" type="button" role="tab" aria-controls="tax-testing" aria-selected="true">Tax Testing</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="dev-automation-tab" data-bs-toggle="tab" data-bs-target="#dev-automation" type="button" role="tab" aria-controls="dev-automation" aria-selected="false">Dev Automation</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="prod-automation-tab" data-bs-toggle="tab" data-bs-target="#prod-automation" type="button" role="tab" aria-controls="prod-automation" aria-selected="false">Prod Automation</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="modifier-testing-tab" data-bs-toggle="tab" data-bs-target="#modifier-testing" type="button" role="tab" aria-controls="modifier-testing" aria-selected="false">Modifier Testing</button>
+      </li>
+    </ul>
+
+    <!-- Tab Content -->
+    <div class="tab-content mt-4">
+      <!-- Tax Testing Section -->
+      <div class="tab-pane fade show active" id="tax-testing" role="tabpanel" aria-labelledby="tax-testing-tab">
+        <div class="row">
+          <div class="col-md-3">
+            <img src="images/burger.webp" alt="Burger" class="img-fluid">
+            <p>Burger T - $26.83</p>
+            <button class="add-to-cart-btn" data-name="Burger" data-price="26.83">Add to Cart</button>
+          </div>
+          <div class="col-md-3">
+            <img src="images/fried chicken.webp" alt="Fried Chicken" class="img-fluid">
+            <p>Fried Chicken T - $35.00</p>
+         <button class="add-to-cart-btn" data-name="Fried chicken" data-price="35.00">Add to Cart</button>
+          </div>
+          <div class="col-md-3">
+            <img src="images/wrap.webp" alt="Wrap" class="img-fluid">
+            <p>Wrap T - $10.83</p>
+         <button class="add-to-cart-btn" data-name="Wrap" data-price="10.83">Add to Cart</button>
+          </div>
+          <div class="col-md-3">
+            <img src="images/pepsi.webp" alt="Pepsi" class="img-fluid">
+            <p>Pepsi T - $16.32</p>
+         <button class="add-to-cart-btn" data-name="pepsi" data-price="16.32">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dev Automation Section -->
+      <div class="tab-pane fade" id="dev-automation" role="tabpanel" aria-labelledby="dev-automation-tab">
+        <div class="row">
+          <div class="col-md-3">
+            <img src="images/burger.webp" alt="Burger D" class="img-fluid">
+            <p>Burger D - $27.99</p>
+         <button class="add-to-cart-btn" data-name="Burger" data-price="27.99">Add to Cart</button>
+
+          </div>
+          <div class="col-md-3">
+            <img src="images/fried chicken.webp" alt="Fried Chicken D" class="img-fluid">
+            <p>Fried Chicken D - $35.00</p>
+         <button class="add-to-cart-btn" data-name="Burger" data-price="35.00">Add to Cart</button>
+
+          </div>
+          <div class="col-md-3">
+            <img src="images/wrap.webp" alt="Wrap D" class="img-fluid">
+            <p>Wrap D - $10.83</p>
+         <button class="add-to-cart-btn" data-name="Burger" data-price="10.83">Add to Cart</button>
+
+          </div>
+          <div class="col-md-3">
+            <img src="images/pepsi.webp" alt="Pepsi D" class="img-fluid">
+            <p>Pepsi D - $16.32</p>
+         <button class="add-to-cart-btn" data-name="Burger" data-price="16.32">Add to Cart</button>
+
+          </div>
+        
+        </div>
+      </div>
+
+      <!-- Prod Automation Section -->
+      <div class="tab-pane fade" id="prod-automation" role="tabpanel" aria-labelledby="prod-automation-tab">
+        <div class="row">
+          <div class="col-md-3">
+            <img src="images/burger.webp" alt="Burger P" class="img-fluid">
+            <p>Burger P - $0.05</p>
+         <button class="add-to-cart-btn" data-name="Burger" data-price="0.05">Add to Cart</button>
+
+          </div>
+          <div class="col-md-3">
+            <img src="images/fried chicken.webp" alt="Fried Chicken P" class="img-fluid">
+            <p>Fried Chicken P - $0.05</p>
+         <button class="add-to-cart-btn" data-name="Burger" data-price="0.05">Add to Cart</button>
+
+          </div>
+          <div class="col-md-3">
+            <img src="images/wrap.webp" alt="Wrap P" class="img-fluid">
+            <p>Wrap P - $0.04</p>
+         <button class="add-to-cart-btn" data-name="Burger" data-price="0.04">Add to Cart</button>
+
+          </div>
+          <div class="col-md-3">
+            <img src="images/pepsi.webp" alt="Pepsi P" class="img-fluid">
+            <p>Pepsi P - $0.04</p>
+         <button class="add-to-cart-btn" data-name="Burger" data-price="0.04">Add to Cart</button>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Modifier Testing Section -->
+      <div class="tab-pane fade" id="modifier-testing" role="tabpanel" aria-labelledby="modifier-testing-tab">
+        <div class="row">
+          <div class="col-md-3">
+            <img src="images/burger.webp" alt="Burger T3" class="img-fluid">
+            <p>Burger T3 - $22.99</p>
+         <button class="add-to-cart-btn" data-name="Burger" data-price="22.99">Add to Cart</button>
+
+          </div>
+          <div class="col-md-3">
+            <img src="images/fried chicken.webp" alt="Fried Chicken P" class="img-fluid">
+            <p>Fried Chicken P - $0.05</p>
+         <button class="add-to-cart-btn" data-name="Burger" data-price="0.05">Add to Cart</button>
+
+          </div>
+          <div class="col-md-3">
+            <img src="images/wrap.webp" alt="Wrap P" class="img-fluid">
+            <p>Wrap P - $0.04</p>
+         <button class="add-to-cart-btn" data-name="Burger" data-price="0.05">Add to Cart</button>
+
+          </div>
+          <div class="col-md-3">
+            <img src="images/pepsi.webp" alt="Pepsi P" class="img-fluid">
+            <p>Pepsi P - $0.04</p>
+         <button class="add-to-cart-btn" data-name="Burger" data-price="0.04">Add to Cart</button>
+
+          </div>
+        </div>
+          
+      </div>
+    </div>
+
+  <!-- Cart container -->
+  <div id="cart-container">
+    <h4>Order Details</h4>
+    <div id="cart-items"></div>
+    <div id="cart-total"></div>
+    <button id="checkout-btn" style="width: 100%;">Checkout</button>
+  </div>
+  
+</main>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
